@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>拾味餐馆 | 城市里的四季餐桌</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="拾味餐馆首页">
+        <span class="brand-mark">拾</span>
+        <span>拾味餐馆</span>
+      </a>
+      <nav class="nav" aria-label="主要导航">
+        <a href="#menu">菜单</a>
+        <a href="#story">理念</a>
+        <a href="#visit">到店</a>
+      </nav>
+      <a class="header-action" href="#reserve">订位</a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">当季食材 · 开放厨房 · 晚餐小聚</p>
+          <h1 id="hero-title">把一顿饭，做成今天最舒服的停靠。</h1>
+          <p class="hero-text">
+            拾味餐馆供应以本地蔬果、手工酱汁和炭火料理为核心的现代家常菜。
+            从工作日晚餐到周末聚会，都有刚好的温度和节奏。
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#reserve">预约今晚</a>
+            <a class="secondary-button" href="#menu">查看菜单</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="餐桌插画">
+          <img src="assets/restaurant-table.svg" alt="摆有主菜、沙拉和饮品的餐桌" />
+        </div>
+      </section>
+
+      <section class="quick-info" aria-label="餐馆信息">
+        <div>
+          <span>营业时间</span>
+          <strong>周二至周日 17:30-22:30</strong>
+        </div>
+        <div>
+          <span>地址</span>
+          <strong>港岛中环安和里 18 号</strong>
+        </div>
+        <div>
+          <span>人均</span>
+          <strong>晚餐 HK$280 起</strong>
+        </div>
+      </section>
+
+      <section class="section menu-section" id="menu">
+        <div class="section-heading">
+          <p class="eyebrow">Chef's Picks</p>
+          <h2>本周推荐</h2>
+        </div>
+        <div class="menu-grid">
+          <article class="dish-card">
+            <div class="dish-photo dish-ember"></div>
+            <div class="dish-content">
+              <span>炭火</span>
+              <h3>迷迭香烤春鸡</h3>
+              <p>慢腌 12 小时，配柠檬黄油汁和烤根茎蔬菜。</p>
+              <strong>HK$168</strong>
+            </div>
+          </article>
+          <article class="dish-card">
+            <div class="dish-photo dish-green"></div>
+            <div class="dish-content">
+              <span>素食</span>
+              <h3>青酱手工宽面</h3>
+              <p>罗勒、松子、帕玛森和脆烤面包屑，清爽但够香。</p>
+              <strong>HK$128</strong>
+            </div>
+          </article>
+          <article class="dish-card">
+            <div class="dish-photo dish-rose"></div>
+            <div class="dish-content">
+              <span>甜点</span>
+              <h3>焦糖海盐布丁</h3>
+              <p>细腻蛋奶底，焦糖微苦，适合两个人慢慢收尾。</p>
+              <strong>HK$68</strong>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section story-section" id="story">
+        <div class="story-copy">
+          <p class="eyebrow">Our Table</p>
+          <h2>不追求复杂，只追求每一口都认真。</h2>
+          <p>
+            我们每天根据市场供应调整小黑板菜单，保留几道稳定招牌，也给季节留一点位置。
+            服务节奏轻松，菜品分量适合分享，酒单偏向自然酒和低负担鸡尾酒。
+          </p>
+        </div>
+        <div class="story-panel">
+          <div>
+            <strong>24</strong>
+            <span>个晚餐席位</span>
+          </div>
+          <div>
+            <strong>6</strong>
+            <span>道季节小菜</span>
+          </div>
+          <div>
+            <strong>1</strong>
+            <span>间开放厨房</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="reserve-section" id="reserve">
+        <div>
+          <p class="eyebrow">Reservation</p>
+          <h2>今晚留一张桌。</h2>
+          <p>接受 2-6 人订位。大型聚餐或包场可提前电话沟通。</p>
+        </div>
+        <form class="reserve-form" id="reserve-form">
+          <label>
+            日期
+            <input type="date" name="date" />
+          </label>
+          <label>
+            人数
+            <select name="party-size">
+              <option>2 人</option>
+              <option>3 人</option>
+              <option>4 人</option>
+              <option>5 人</option>
+              <option>6 人</option>
+            </select>
+          </label>
+          <label>
+            电话
+            <input type="tel" name="phone" placeholder="+852 9123 4567" />
+          </label>
+          <button type="submit">提交订位</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="visit">
+      <div>
+        <strong>拾味餐馆</strong>
+        <span>港岛中环安和里 18 号地下</span>
+      </div>
+      <div>
+        <span>hello@shiwei.example</span>
+        <span>+852 2345 6789</span>
+      </div>
+    </footer>
+  </body>
+</html>
